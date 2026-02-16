@@ -28,15 +28,17 @@ body {
   z-index: 10;
   max-width: 360px;
   padding: 14px 16px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  background: rgba(7, 18, 12, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(7, 18, 12, 0.7);
   backdrop-filter: blur(6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
 }
 
 .title {
   font-size: 22px;
   letter-spacing: 1px;
   margin-bottom: 4px;
+  text-shadow: 0 0 16px rgba(180, 220, 200, 0.25);
 }
 
 .subtitle {
@@ -64,4 +66,6 @@ body {
 
 canvas {
   display: block;
+  position: fixed;
+  inset: 0;
 }
